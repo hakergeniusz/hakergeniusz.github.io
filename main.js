@@ -320,6 +320,8 @@ const FEATURED_REPOS = [
   { name: 'pi-rs', description: 'Rust rewrite of the Pi coding-agent harness (earendil-works/pi)', language: 'Rust', stars: 0, forks: 0, flag: 'Pinned' },
   { name: 'emoxidize', description: 'Single-instance GTK4 emoji picker - clean-room Rust implementation of Emojify', language: 'Rust', stars: 0, forks: 0, flag: 'Pinned' },
   { name: 'sakura-temple-wgpu', description: 'Grand Sakura Valley: native Rust + wgpu 30/WGSL voxel diorama with GPU petals and PCF shadows', language: 'Rust', stars: 0, forks: 0, flag: 'Featured' },
+  { name: 'oxmpeg', description: 'WIP pure-Rust rewrite of FFmpeg - decoders, muxers and a wgpu player', language: 'Rust', stars: 0, forks: 0, flag: 'WIP' },
+  { name: 'yt-dlp-rs', description: 'Partial Rust rewrite of yt-dlp - standalone YouTube downloader', language: 'Rust', stars: 0, forks: 0, flag: 'WIP' },
   { name: 'Frame', description: 'Independent keyboard-driven media player - GTK4/libadwaita rewrite of Cine with libmpv', language: 'Rust', stars: 0, forks: 0 },
   { name: 'radix', description: 'Clean-room black-box rewrite of GNOME Calculator in Rust/GTK4', language: 'Rust', stars: 0, forks: 0 },
   { name: 'hashcheck', description: 'Check hashes for your files - GTK4/libadwaita app in Rust', language: 'Rust', stars: 0, forks: 0 },
