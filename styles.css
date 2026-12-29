@@ -538,6 +538,7 @@ html.tiles-open, html.tiles-open body { overflow: hidden; }
 .repo-meta span { display: inline-flex; align-items: center; gap: 5px; }
 .repo-meta svg { width: 13px; height: 13px; }
 .lang-dot { width: 9px; height: 9px; background: #dea584; border: 1px solid var(--border); }
+.lang-dot.blood { background: #b31217; }
 .lang-dot.python { background: #3572a5; }
 .lang-dot.typescript { background: #3178c6; }
 .lang-dot.ruby { background: #701516; }
