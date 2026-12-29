@@ -319,6 +319,8 @@ const FEATURED_REPOS = [
   { name: 'freecam', description: 'Freecam - control your camera separately from your player. A Horizon native mod ported from the Minecraft Freecam mod', language: 'Rust', stars: 1, forks: 1, flag: 'Pinned' },
   { name: 'pi-rs', description: 'Rust rewrite of the Pi coding-agent harness (earendil-works/pi)', language: 'Rust', stars: 0, forks: 0, flag: 'Pinned' },
   { name: 'emoxidize', description: 'Single-instance GTK4 emoji picker - clean-room Rust implementation of Emojify', language: 'Rust', stars: 0, forks: 0, flag: 'Pinned' },
+  { name: 'red-bat', description: 'Native Blood rewrite of bat - syntax-highlighting cat/pager with all 27 bat themes', language: 'Blood', stars: 0, forks: 0, flag: 'Pinned' },
+  { name: 'bls', description: 'Blood ls - native Blood rewrite of eza with fast directory listings, colors and icons', language: 'Blood', stars: 0, forks: 0, flag: 'Pinned' },
   { name: 'sakura-temple-wgpu', description: 'Grand Sakura Valley: native Rust + wgpu 30/WGSL voxel diorama with GPU petals and PCF shadows', language: 'Rust', stars: 0, forks: 0, flag: 'Featured' },
   { name: 'oxmpeg', description: 'WIP pure-Rust rewrite of FFmpeg - decoders, muxers and a wgpu player', language: 'Rust', stars: 0, forks: 0, flag: 'WIP' },
   { name: 'yt-dlp-rs', description: 'Partial Rust rewrite of yt-dlp - standalone YouTube downloader', language: 'Rust', stars: 0, forks: 0, flag: 'WIP' },
@@ -445,7 +447,7 @@ async function loadLiveRepos() {
       return {
         ...repo,
         description: l.description || repo.description,
-        language: l.language || repo.language,
+        language: repo.language === 'Blood' ? 'Blood' : (l.language || repo.language),
         stars: l.stargazers_count ?? repo.stars,
         forks: l.forks_count ?? repo.forks
       };
