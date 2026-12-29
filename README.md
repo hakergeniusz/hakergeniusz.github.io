@@ -24,6 +24,7 @@ The site hosts thin forwarders to the canonical installers:
 ```sh
 curl -fsSL https://hakergeniusz.github.io/pico/install.sh | sh
 curl -fsSL https://hakergeniusz.github.io/rustfetch/install.sh | sh
+curl -fsSL https://hakergeniusz.github.io/bloodfetch/install.sh | sh
 curl -fsSL https://hakergeniusz.github.io/pi-rs/install.sh | sh
 curl -fsSL https://hakergeniusz.github.io/bls/install.sh | sh
 curl -fsSL https://hakergeniusz.github.io/red-bat/install.sh | sh

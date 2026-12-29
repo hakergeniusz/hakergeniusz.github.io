@@ -314,6 +314,7 @@ $$('[data-copy]').forEach((btn) => btn.addEventListener('click', async (event) =
 const FEATURED_REPOS = [
   { name: 'pico', description: 'Minimal Micro-inspired terminal text editor in Rust - line numbers, mouse selection, scrollbar and MIT license', language: 'Rust', stars: 0, forks: 0, flag: 'Pinned' },
   { name: 'rustfetch', description: 'Fastfetch- and hyfetch-inspired Rust system info tool', language: 'Rust', stars: 0, forks: 0, flag: 'Pinned' },
+  { name: 'bloodfetch', description: 'Native Blood rewrite of fastfetch - fastfetch 2.73.1 parity with faster startup', language: 'Blood', stars: 0, forks: 0, flag: 'Pinned' },
   { name: 'discord-bot', description: 'Yet Another Shitty Made Discord Bot', language: 'Python', stars: 2, forks: 2, flag: 'Pinned' },
   { name: 'griffel', description: 'A distraction-free Markdown editor for Linux, written in Rust', language: 'Rust', stars: 1, forks: 0, flag: 'Pinned' },
   { name: 'freecam', description: 'Freecam - control your camera separately from your player. A Horizon native mod ported from the Minecraft Freecam mod', language: 'Rust', stars: 1, forks: 1, flag: 'Pinned' },
