@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 — eaten</title>
+  <link rel="stylesheet" href="/styles.css?v=28" />
+  <style>
+    .eaten-page { min-height: 70vh; display: grid; place-items: center; text-align: center; }
+    .eaten-page h1 { font-family: var(--font-display); font-size: clamp(48px, 12vw, 120px); line-height: .9; }
+    .eaten-page h1 span { background: var(--accent); color: #111; padding: 0 .15em; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-dot"></span>hakergeniusz.github.io</a>
+    <a class="btn" href="/">← Go home</a>
+  </header>
+
+  <main class="wrap eaten-page">
+    <div>
+      <h1>404<br><span>EATEN</span></h1>
+      <p style="font:700 13px var(--font-mono); text-transform:uppercase; margin-top:18px">
+        Pac-Man ate <code id="path"></code>. Good job.
+      </p>
+      <div class="btn-row" style="justify-content:center; margin-top:24px">
+        <button class="btn btn-primary" id="respawn">Respawn Pac-Man</button>
+        <button class="btn" id="ghosttyBtn">Open ghostty</button>
+      </div>
+      <p style="font:400 12px var(--font-mono); color:var(--muted); margin-top:24px">
+        Tip: try typing <code>pacman</code> or <code>ghostty</code> here too.
+      </p>
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script>
+    document.getElementById('path').textContent = location.pathname;
+    // Reuse your main.js easter eggs if you load it, or quick inline:
+    document.getElementById('respawn').onclick = () => {
+      if(window.parent !== window) return;
+      location.href = '/?pacman'; // triggers your existing ?pacman egg
+    };
+    document.getElementById('ghosttyBtn').onclick = () => {
+      location.href = '/#'; // then user types ghostty in console
+    };
+    // Instant joke: show toast like your site does
+    const toast = document.getElementById('toast');
+    setTimeout(()=>{ toast.textContent='404: TOKEN NOT FOUND'; toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),1800); },400);
+  </script>
+</body>
+</html>
