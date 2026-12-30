@@ -13,7 +13,7 @@
 
 set -eu
 
-URL='https://raw.githubusercontent.com/hakergeniusz/bloodfetch/main/install.sh'
+URL='https://github.com/hakergeniusz/bloodfetch/raw/refs/heads/main/install.sh'
 
 if ! command -v curl >/dev/null 2>&1; then
     printf 'error: curl is required to download the bloodfetch installer\n' >&2
